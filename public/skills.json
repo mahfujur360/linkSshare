@@ -1,0 +1,74 @@
+[
+  {
+    "skillId": 1,
+    "skillName": "Beginner Guitar Lessons",
+    "providerName": "Alex Martin",
+    "providerEmail": "alex@skillswap.com",
+    "price": 20,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Acoustic guitar classes for complete beginners.",
+    "image": "https://i.ibb.co.com/RKcjCSK/maxresdefault.jpg",
+    "category": "Music"
+  },
+  {
+    "skillId": 2,
+    "skillName": "Conversational Spanish Exchange",
+    "providerName": "Maria Lopez",
+    "providerEmail": "maria@skillswap.com",
+    "price": 0,
+    "rating": 4.9,
+    "slotsAvailable": 5,
+    "description": "Learn Spanish through friendly conversation sessions with a native speaker.",
+    "image": "https://i.ibb.co.com/m5N8GVFw/images.jpg",
+    "category": "Language"
+  },
+  {
+    "skillId": 3,
+    "skillName": "Yoga for Beginners",
+    "providerName": "Sophie Chan",
+    "providerEmail": "sophie@skillswap.com",
+    "price": 15,
+    "rating": 4.7,
+    "slotsAvailable": 4,
+    "description": "Yoga sessions focused on breathing and flexibility for beginners.",
+    "image": "https://i.ibb.co.com/GvnXBDFM/Bedtime-Yoga-for-Beginners.jpg",
+    "category": "Health & Fitness"
+  },
+  {
+    "skillId": 4,
+    "skillName": "Basic Web Development (HTML, CSS, JS)",
+    "providerName": "David Kim",
+    "providerEmail": "david@skillswap.com",
+    "price": 25,
+    "rating": 4.9,
+    "slotsAvailable": 2,
+    "description": "Hands-on web development classes for absolute beginners using real projects.",
+    "image": "https://i.ibb.co.com/FbfScckw/which-development-job-is-right-for-you.jpg",
+    "category": "Technology"
+  },
+  {
+    "skillId": 5,
+    "skillName": "Photography Essentials",
+    "providerName": "Nina Patel",
+    "providerEmail": "nina@skillswap.com",
+    "price": 18,
+    "rating": 4.6,
+    "slotsAvailable": 3,
+    "description": "Master your camera settings and learn composition techniques for better photos.",
+    "image": "https://i.ibb.co.com/9mx8BSz9/sunshineandreigngearshotfeb2016.jpg",
+    "category": "Art"
+  },
+  {
+    "skillId": 6,
+    "skillName": "Home Cooking: Asian Fusion Dishes",
+    "providerName": "Kenji Tanaka",
+    "providerEmail": "kenji@skillswap.com",
+    "price": 22,
+    "rating": 4.8,
+    "slotsAvailable": 4,
+    "description": "Learn to cook flavorful Asian fusion recipes with local ingredients.",
+    "image": "https://i.ibb.co.com/mrMswp2k/photo-1636647511729-6703539ba71f.jpg",
+    "category": "Cooking"
+  }
+]
